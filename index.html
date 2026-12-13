@@ -1,1 +1,289 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>G. Shashidhar Goud | SOC Analyst Portfolio</title>
+  <meta name="description" content="Cybersecurity portfolio of G. Shashidhar Goud, aspiring SOC Analyst focused on defensive security.">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #111c30;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      border-bottom: 1px solid #263650;
+    }
+
+    header h2 {
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    section {
+      padding: 65px 10%;
+    }
+
+    .hero {
+      min-height: 390px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      background: linear-gradient(120deg, #111c30, #0b1120);
+    }
+
+    .hero h1 {
+      font-size: clamp(30px, 5vw, 48px);
+      color: #38bdf8;
+      margin-bottom: 10px;
+    }
+
+    .hero h3 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+
+    .hero p, .section-text {
+      max-width: 750px;
+      color: #b8c5d8;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #172b45;
+      border: 1px solid #285477;
+      color: #7dd3fc;
+      padding: 6px 12px;
+      border-radius: 20px;
+      margin: 18px 5px 0 0;
+      font-size: 13px;
+    }
+
+    h2.section-title {
+      color: #38bdf8;
+      font-size: 27px;
+      margin-bottom: 22px;
+    }
+
+    .card {
+      background: #111c30;
+      border: 1px solid #263650;
+      border-radius: 12px;
+      padding: 24px;
+      margin: 18px 0;
+    }
+
+    .card h3 {
+      color: #7dd3fc;
+      margin-bottom: 10px;
+    }
+
+    .card p, .card li {
+      color: #c2ccda;
+    }
+
+    .card ul {
+      padding-left: 22px;
+      margin-top: 10px;
+    }
+
+    .contact a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111c30;
+      color: #94a3b8;
+      border-top: 1px solid #263650;
+    }
+
+    @media (max-width: 600px) {
+      header {
+        padding: 18px 5%;
+      }
+
+      nav a {
+        margin: 0 10px 0 0;
+      }
+
+      section {
+        padding: 45px 6%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h2>Shashidhar | Cybersecurity</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>G. Shashidhar Goud</h1>
+    <h3>Aspiring SOC Analyst | Defensive Security</h3>
+    <p>
+      BSc Computer Science graduate building practical skills
+      in security monitoring, endpoint detection, log analysis
+      and incident investigation.
+    </p>
+
+    <div>
+      <span class="tag">SOC Operations</span>
+      <span class="tag">SIEM</span>
+      <span class="tag">Windows Security</span>
+      <span class="tag">Threat Detection</span>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="card">
+      <p>
+        I am an aspiring Security Operations Center (SOC) Analyst
+        with a BSc in Computer Science. My focus is defensive
+        cybersecurity, understanding endpoint activity, identifying
+        suspicious behavior and learning incident response.
+      </p>
+      <p>
+        I am developing my practical knowledge through hands-on
+        cybersecurity labs, Windows security investigations,
+        network analysis and SIEM training.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills & Learning</h2>
+    <div class="card">
+      <ul>
+        <li>Security monitoring and alert investigation</li>
+        <li>Windows security and endpoint telemetry</li>
+        <li>SIEM fundamentals and log management</li>
+        <li>Network traffic analysis with Wireshark</li>
+        <li>Linux command-line fundamentals</li>
+        <li>Phishing and email analysis</li>
+        <li>Incident response fundamentals</li>
+        <li>LimaCharlie endpoint detection and response</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Hands-on Projects</h2>
+
+    <div class="card">
+      <h3>01. Endpoint Threat Detection & Investigation</h3>
+      <p><strong>Tools:</strong> LimaCharlie, Windows 11,
+        Windows Defender</p>
+      <ul>
+        <li>Performed a controlled endpoint security lab exercise.</li>
+        <li>Configured a detection rule for Mimikatz-related
+          process activity.</li>
+        <li>Examined process creation telemetry and parent-child
+          process relationships.</li>
+        <li>Observed Windows Defender block and quarantine
+          the executable.</li>
+        <li>Reviewed the detection alert and supporting timeline.</li>
+      </ul>
+      <p>
+        <strong>Outcome:</strong> Suspicious process activity
+        generated a detection, and Windows Defender blocked
+        and quarantined the executable. Successful credential
+        extraction was not established.
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>02. SIEM & Log Management Learning</h3>
+      <p>
+        Studying SIEM architecture, centralized logging,
+        event collection, detection rules and security
+        event correlation through SOC training.
+      </p>
+      <p><strong>Status:</strong> Learning in progress.</p>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education & Certifications</h2>
+
+    <div class="card">
+      <h3>BSc Computer Science</h3>
+      <p>Osmania University, Hyderabad</p>
+      <p>Graduated: 2025</p>
+    </div>
+
+    <div class="card">
+      <h3>Certifications & Training</h3>
+      <ul>
+        <li>CompTIA Security+ — Completed</li>
+        <li>Cisco Networking Certificate — Completed</li>
+        <li>TCM Security SOC Operations 101 — In Progress</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="section-title">Professional Profile</h2>
+    <div class="card">
+      <p>
+        Interested in entry-level SOC Analyst and defensive
+        cybersecurity opportunities.
+      </p>
+      <p>
+        GitHub:
+        <a href="https://github.com/shase321" target="_blank">
+          github.com/shase321
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 G. Shashidhar Goud | Cybersecurity Portfolio</p>
+    <p>Built with HTML and CSS | Hosted on GitHub Pages</p>
+  </footer>
+
+</body>
+</html>
